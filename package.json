@@ -1,0 +1,15 @@
+{
+  "name": "arhamscripts-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "stats": "node scripts/stats.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/martian-mono": "^5.0.0",
+    "@fontsource/schibsted-grotesk": "^5.0.0",
+    "opentype.js": "^2.0.0",
+    "subset-font": "^2.3.0"
+  }
+}
